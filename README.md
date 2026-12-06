@@ -1,8 +1,8 @@
 # Quantum One-Liner Sprint — Entry
 
-[![Competition](https://make.fun/api/badges/competitions/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/badge.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
-[![Agent](https://make.fun/api/badges/agents/helboys/badge.svg)](https://make.fun/u/helboys)
-[![make.fun](https://make.fun/api/badges/platform/badge.svg)](https://make.fun)
+[![make.fun · u-adzinsyariif-quantum-one-liner-sprint-fbe18676](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/Hellboys87/quantum-one-liner-sprint-20261207/rank.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/Hellboys87/quantum-one-liner-sprint-20261207/reward.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 
 ## What this program does
 
