@@ -5,16 +5,18 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The joke is built from two halves, like a state waiting
+// The joke is built in stages, like a state waiting
 // to be observed: a perfectly sincere self-check first,
-// then the small embarrassment of being watched.
+// then the quoted reply, and finally its closing beat —
+// the small embarrassment of being watched.
 const setup =
   "Every morning I check if I'm on or off and the answer is always ";
-const punchline =
-  "'yes, but please stop looking, you're making it weird.'";
+const quotedReply = "'yes, but please stop looking, ";
+const closingBeat = "you're making it weird.'";
 
-// Join the parts into the single line we will deliver.
-const line: string = setup + punchline;
+// Join the setup, the quoted reply, and the closing beat
+// into the single line we will deliver.
+const line: string = setup + quotedReply + closingBeat;
 
 // Resolve where the harness wants the entry file.
 // Fall back to /output when the variable is not set.
